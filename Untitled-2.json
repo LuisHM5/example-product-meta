@@ -1,0 +1,72 @@
+{
+  "requests": [
+    {
+      "method": "UPDATE",
+      "data": {
+        "unknown_field": "unknown_field_value",
+        "id": "batch_api_product_123",
+        "item_group_id": "g1",
+        "price": "14 GBP",
+        "image": [
+          { "url": "http://website.com/image4.jpg", "tag": ["t1", "t2"] },
+          { "url": "http://website.com/image5.jpg", "tag": ["t1", "t2"] }
+        ],
+        "additional_variant_attribute": "Scent:Fruity,Flavor:Apple",
+        "age_group": "adult",
+        "applink": {
+          "android_url": "a://b/c",
+          "android_package": "android.topwidgets",
+          "android_app_name": "TopWidgets",
+          "ios_url": "d://e/f",
+          "ios_app_store_id": "123456",
+          "ios_app_name": "TopWidgets"
+        },
+        "brand": "Top Widgets",
+        "color": "yellow",
+        "condition": "new",
+        "custom_label_0": "label1",
+        "custom_number_0": 2022,
+        "description": "Test description.",
+        "rich_text_description": "<b>Test</b> <u>description</u>.",
+        "disabled_capabilities": ["marketplace", "b2c_marketplace"],
+        "fb_product_category": "Apparel & Accessories > Clothing > Suits > Tuxedos",
+        "gender": "unisex",
+        "google_product_category": "543586",
+        "gtin": "7798102151036",
+        "expiration_date": "2030-01-01",
+        "link": "http://website.com/product.html",
+        "importer_address": {
+          "street1": "1 Hacker Way",
+          "street2": "Building 18",
+          "city": "Menlo Park",
+          "region": "OK",
+          "postal_code": "94025",
+          "country": "US"
+        },
+        "importer_name": "Top Widgets",
+        "mobile_link": "https://m.topwidgets.com/products/batch_api_product_123",
+        "quantity_to_sell_on_facebook": 42,
+        "material": "stainless steel",
+        "mpn": "twp123",
+        "ordering_index": 0,
+        "origin_country": "JP",
+        "pattern": "stripes",
+        "product_type": "Widgets > Metal Widgets > Striped Metal Widgets",
+        "rating_count": 1002132,
+        "sale_price": "11 GBP",
+        "sale_price_effective_date": "2025-11-01T12:00-0300/2025-12-01T00:00-0300",
+        "size": "Small",
+        "shipping": "US:CA:Ground:9.99 USD,US:NY:Air:15.99 USD",
+        "title": "Test Product Name",
+        "user_rating": 4.5,
+        "vendor_id": "marketplace_id_product_123",
+        "availability": "in stock",
+        "internal_label": ["Literary Girl", "Another tag"],
+        "video": [
+          { "url": "https://website.com/p123.mpg", "tag": ["steel", "widget"] }
+        ]
+      }
+    }
+  ],
+  "item_type": "PRODUCT_ITEM"
+}
